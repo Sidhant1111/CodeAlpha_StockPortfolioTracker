@@ -2,7 +2,7 @@
 
 **Project:** Stock Portfolio Tracker  
 **Internship:** CodeAlpha Python Internship  
-**Author:** Aashu Raj  
+
 
 ---
 
